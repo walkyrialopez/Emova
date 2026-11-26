@@ -10,48 +10,28 @@
     <string name="greeting_late">¿Aún despierto? 🌟</string>
 
     <!-- Today screen -->
-    <string name="today_subtitle_all_done">¡Completaste todos tus hábitos hoy! 🎉</string>
-    <string name="today_subtitle_default">Tu revisión de bienestar diaria</string>
-    <string name="today_label">Hoy</string>
-    <string name="today_day_streak">días seguidos</string>
-    <string name="today_habits_title">Hábitos de Hoy</string>
     <string name="today_all_done_title">¡Todo listo por hoy!</string>
     <string name="today_all_done_subtitle">Tu constancia está generando un cambio real.</string>
 
     <!-- Habit cards -->
     <string name="habit_checkin_title">Mis Emociones</string>
-    <string name="habit_checkin_pending">¿Cómo te sientes hoy?</string>
 
     <string name="habit_gratitude_title">Diario de Gratitud</string>
-    <string name="habit_gratitude_progress">%1$d/4 escritas — ¡sigue así!</string>
-    <string name="habit_gratitude_pending">Escribe por lo que estás agradecido hoy</string>
 
     <string name="habit_breathing_title">Calma</string>
-    <string name="habit_breathing_pending">Tómate 3 minutos para respirar</string>
 
     <string name="habit_lesson_title">Lección Diaria</string>
-    <string name="habit_lesson_pending">Aprende algo nuevo sobre tus emociones</string>
 
     <!-- Micro habits card -->
-    <string name="micro_habits_title">Micro Hábitos</string>
-    <string name="micro_habits_pending">Pequeñas acciones, gran impacto</string>
-    <string name="micro_habits_all_done">¡Los %1$d de hoy, listos! 🏆</string>
-    <string name="micro_habits_progress">%1$d de %2$d hábitos hechos</string>
 
     <!-- Check-In screen -->
-    <string name="checkin_title">¿Cómo te sientes?</string>
-    <string name="checkin_subtitle">Elige la emoción que más se acerca a lo que sientes ahora</string>
     <string name="checkin_intensity">Intensidad</string>
     <string name="checkin_intensity_value">%1$d / 10</string>
     <string name="checkin_mild">Leve</string>
     <string name="checkin_intense">Intenso</string>
-    <string name="checkin_save">Guardar Registro</string>
-    <string name="checkin_saving">Guardando…</string>
 
     <!-- Settings / Language -->
     <string name="settings_language">Idioma</string>
-    <string name="language_english">English</string>
-    <string name="language_spanish">Español</string>
 
     <!-- Wellness tip of the day -->
     <string name="wellness_tip_label">Consejo de bienestar del día</string>
@@ -128,20 +108,7 @@
         <item>Una caminata de 15 minutos diarios hace más por tu bienestar que un entrenamiento intenso una vez por semana.</item>
     </string-array>
     <!-- Journal screen -->
-    <string name="journal_title">Diario</string>
-    <string name="journal_feeling">Sintiéndome %1$s</string>
-    <string name="journal_placeholder">Escribe tus pensamientos aquí…</string>
-    <string name="journal_back">Atrás</string>
-    <string name="journal_skip">Omitir</string>
-    <string name="journal_next">Siguiente →</string>
-    <string name="journal_finish">Terminar ✓</string>
     <!-- Journal & AI Flow -->
-    <string name="journal_dump_title">¿Qué tienes en mente?</string>
-    <string name="journal_dump_subtitle">Escríbelo sin filtros. Estoy aquí para escucharte.</string>
-    <string name="journal_dump_skip">Saltar este paso</string>
-    <string name="journal_dump_continue">Continuar</string>
-    <string name="journal_ai_disclaimer">La IA puede cometer errores. Tus datos son anónimos y se guardan solo en este dispositivo.</string>
-    <string name="journal_intensity_after">¿Qué tan intensa es esta emoción ahora mismo?</string>
 
     <string name="lesson_cat_deepdive">Inmersión profunda</string>
 
@@ -304,25 +271,12 @@
 
     <!-- Insights screen -->
     <string name="insights_title">Estadísticas</string>
-    <string name="insights_day_streak">Días seguidos</string>
-    <string name="insights_avg_intensity">Intensidad media</string>
-    <string name="insights_top_feeling">Emoción principal</string>
-    <string name="insights_weekly">Semanal</string>
-    <string name="insights_monthly">Mensual</string>
     <string name="insights_all_time">Todo</string>
-    <string name="insights_checkins">Registros</string>
-    <string name="insights_emotion_mix">Mezcla de emociones</string>
-    <string name="insights_patterns">Patrones</string>
     <string name="insights_empty_title">Aún no hay registros</string>
-    <string name="insights_empty_subtitle">Empieza a registrarte cada día para ver tus patrones aquí</string>
 
     <!-- Growth screen tabs -->
-    <string name="growth_tab_lessons">⭐  Lecciones</string>
-    <string name="growth_tab_reflect">🤝  Reflexionar</string>
-    <string name="growth_tab_words">📚  Palabras</string>
 
     <!-- Wellness screen tabs -->
-    <string name="wellness_tab_breathe">🌬️ Respirar</string>
     <string name="wellness_tab_gratitude">🙏 Gratitud</string>
     <string name="wellness_tab_habits">✨ Hábitos</string>
     <string name="wellness_tab_tips">💡 Consejos</string>
@@ -378,10 +332,6 @@
     <string name="thermo_done_body">Tomarte un momento para examinar tus pensamientos es una de las cosas más poderosas que puedes hacer por tu salud mental.</string>
     <string name="thermo_done_button">Volver a Hoy</string>
     <!-- Insights period labels -->
-    <string name="period_this_week">Esta semana</string>
-    <string name="period_last_week">La semana pasada</string>
-    <string name="period_weeks_ago">Hace %1$d semanas</string>
-    <string name="period_all_time">Todo el tiempo</string>
 
     <!-- Day names for patterns -->
     <string name="day_sundays">Los domingos</string>
@@ -393,19 +343,7 @@
     <string name="day_saturdays">Los sábados</string>
 
     <!-- Pattern insights -->
-    <string name="pattern_hard_day_title">%1$s son más difíciles</string>
-    <string name="pattern_hard_day_desc">El %1$d%% de tus registros de %2$s son emociones difíciles. Intenta planear algo agradable ese día.</string>
-    <string name="pattern_best_day_title">%1$s son tus mejores días</string>
-    <string name="pattern_best_day_desc">El %1$d%% de tus %2$s son emociones positivas. ¡Observa qué hace especial ese día!</string>
-    <string name="pattern_streak_title">¡Racha de %1$d días!</string>
-    <string name="pattern_streak_desc">Te has registrado %1$d días seguidos. La constancia es la base del autoconocimiento.</string>
-    <string name="pattern_high_intensity_title">Semana de alta intensidad</string>
-    <string name="pattern_high_intensity_desc">Has sentido las cosas con profundidad este período. Asegúrate de darte tiempo para recuperarte.</string>
-    <string name="pattern_mostly_positive_title">Mayormente positivo</string>
-    <string name="pattern_mostly_positive_desc">El %1$d%% de tus emociones este período son positivas. Estás en una buena etapa.</string>
     <!-- Breathing screen -->
-    <string name="breathe_title">Respirar</string>
-    <string name="breathe_subtitle">Elige un ejercicio de respiración</string>
     <string name="breathe_back">← Atrás</string>
     <string name="breathe_rounds_left">%1$d rondas restantes</string>
     <string name="breathe_inhale">Inhalar</string>
@@ -419,25 +357,16 @@
     <string name="breathe_done">Listo</string>
     <string name="breathe_begin">Comenzar</string>
     <string name="breathe_pause">Pausar</string>
-    <string name="breathe_tip_label">💡 Consejo</string>
-    <string name="breathe_tip_body">Incluso 3 minutos de respiración intencional pueden reducir los niveles de cortisol y calmar tu sistema nervioso.</string>
     <string-array name="breathing_pattern_names">
         <item>Respiración en Caja</item>
         <item>4-7-8 Relajante</item>
         <item>Calma Profunda</item>
         <item>Energizante</item>
     </string-array>
-    <string-array name="breathing_pattern_descs">
-        <item>Reduce el estrés y mejora la concentración. Usado por los Navy SEALs.</item>
-        <item>Calma el sistema nervioso. Ideal antes de dormir.</item>
-        <item>Respiración lenta y sencilla para aliviar la ansiedad.</item>
-        <item>Inhalaciones rápidas para aumentar el estado de alerta y la energía.</item>
-    </string-array>
 
     <!-- Gratitude screen -->
     <string name="gratitude_title">Diario de Gratitud</string>
     <string name="gratitude_subtitle">Escribe por lo que estás agradecido hoy</string>
-    <string name="gratitude_history">Historial</string>
     <string name="gratitude_save_single">Guardar 1 gratitud ✓</string>
     <string name="gratitude_save_plural">Guardar %1$d gratitudes ✓</string>
     <string name="gratitude_write_prompt">Escribe al menos una cosa…</string>
@@ -452,9 +381,6 @@
     <string name="gratitude_empty">Aún no hay entradas.\n¡Empieza tu práctica de gratitud hoy!</string>
     <!-- Why It Works Cards -->
     <string name="why_it_works_gratitude">Escribir lo bueno no es ignorar los problemas. Es entrenar a tu cerebro para detectar oportunidades y alegrías que antes pasaban desapercibidas.</string>
-    <string name="why_it_works_breathing">Las exhalaciones largas le envían una señal directa a tu sistema nervioso indicándole que estás a salvo, desactivando la ansiedad en segundos.</string>
-    <string name="why_it_works_journal">Ponerle nombre a lo que sientes transfiere la energía de tu centro de alarma a tu centro de lógica. Escribir literalmente calma el cerebro.</string>
-    <string name="why_it_works_checkin">Pausar para identificar tu emoción exacta reduce su intensidad. La conciencia es el primer paso hacia el equilibrio emocional.</string>
     <string-array name="gratitude_placeholders">
         <item>Una pequeña comodidad que disfrutaste…</item>
         <item>Un reto del que aprendiste algo hoy…</item>
@@ -549,24 +475,15 @@
         <item>Haz una pausa y cuenta tus bendiciones hoy.</item>
     </string-array>
 
-    <string name="insights_discovery_label">✨ Descubrimiento</string>
     <string name="insights_first_checkin_cta">Haz tu primer registro</string>
     <string name="insights_positive_label">Positivo</string>
     <string name="insights_checkins_label">Registros</string>
 
-    <string name="pattern_shield_title">Tu escudo protector</string>
-    <string name="pattern_shield_desc">Los días de \'Calma Analógica\', tus picos de estrés desaparecen. Es tu ancla emocional.</string>
-    <string name="pattern_gratitude_title">El efecto gratitud</string>
-    <string name="pattern_gratitude_desc">Tu práctica de aprecio funciona: esos días suelen terminar en positivo.</string>
-
-    <string name="tip_title_default">Tip de bienestar</string>
-    <string name="tip_body_default">Ponerle nombre a una emoción reduce su poder sobre ti y ayuda a tu cerebro a procesarla.</string>
     <!-- Gold Habits screen -->
     <string name="habits_title">Hábitos de oro</string>
     <string name="habits_subtitle">Pequeñas acciones que suman un gran día</string>
     <string name="habits_done_title">¡Todos los hábitos hechos!</string>
     <string name="habits_done_subtitle">Hoy te cuidaste a ti mismo.</string>
-    <string name="intention_focus">Enfoque único</string>
     <string-array name="gold_habit_titles">
         <item>Hidratación</item>
         <item>Luz solar</item>
@@ -610,10 +527,6 @@
     <string name="tip_cat_sleep">Sueño</string>
     <string name="tip_cat_focus">Concentración</string>
     <!-- SOS Panel -->
-    <string name="sos_overwhelmed">¿Te sientes abrumado?</string>
-    <string name="sos_subtitle">Toca para calmarte al instante</string>
-    <string name="sos_grounding_button">5-4-3-2-1\nAnclaje</string>
-    <string name="sos_breathing_button">4-7-8\nRespiración</string>
     <string name="sos_next">Siguiente →</string>
     <string name="sos_calmer">Me siento más tranquilo ✓</string>
     <string name="sos_close">Cerrar</string>
@@ -707,7 +620,6 @@
     <string name="nav_insights">Estadísticas</string>
     <string name="nav_wellness">Bienestar</string>
     <string name="nav_growth">Crecimiento</string>
-    <string name="nav_settings">Ajustes</string>
 
     <!-- Settings screen remaining strings -->
     <string name="settings_title">Ajustes</string>
@@ -715,9 +627,6 @@
     <string name="settings_notif_title">Recordatorio Diario</string>
     <string name="settings_notif_subtitle">Recibe un recordatorio para registrarte</string>
     <string name="settings_reminder_time">Hora del Recordatorio</string>
-    <string name="settings_export_title">Exportar tu Diario</string>
-    <string name="settings_export_subtitle">Descarga todos tus registros y entradas como un archivo CSV</string>
-    <string name="settings_export_button">Exportar a CSV</string>
     <string name="settings_about_section">ℹ️ Acerca de</string>
     <string name="settings_about_app">App</string>
     <string name="settings_about_app_value">Emova – Tu inteligencia emocional</string>
@@ -750,8 +659,6 @@
     <string name="lesson_re02_desc">Un hábito que puede cambiar cómo respondes bajo estrés.</string>
     <string name="lesson_ss01_title">Dar Retroalimentación con Cuidado</string>
     <string name="lesson_ss01_desc">La retroalimentación es un regalo — cuando se da bien.</string>
-    <string name="lesson_mo01_title">Inmersión en Gratitud</string>
-    <string name="lesson_mo01_desc">Ve más allá de hacer listas — explora por qué estás agradecido.</string>
 
     <!-- Lesson content: sa_01 -->
     <string name="lesson_sa01_prompt">Piensa en un momento de esta semana en que te sentiste incómodo. En lugar de \'mal\' o \'estresado\', ¿cuál es la palabra más precisa para lo que sentiste?</string>
@@ -821,9 +728,6 @@
     <string name="lesson_ss01_opt3_fb">La retroalimentación indirecta rara vez genera cambio y puede parecer cobarde. Sé específico y directo pero amable.</string>
 
     <!-- Lesson content: mo_01 -->
-    <string name="lesson_mo01_prompt1">Nombra a alguien que haya hecho una diferencia positiva en tu vida recientemente. ¿Qué hizo específicamente?</string>
-    <string name="lesson_mo01_prompt2">¿Cuál es una cosa pequeña de hoy que normalmente pasarías por alto?</string>
-    <string name="lesson_mo01_prompt3">¿Por qué desafío estás agradecido, aunque haya sido difícil?</string>
     <!-- Vocabulary words (29 entries, order must match vocabularyList) -->
     <string-array name="vocab_words">
         <item>Euforia</item><item>Contentamiento</item><item>Deleite</item><item>Éxtasis</item>
@@ -947,20 +851,6 @@
     <string-array name="vocab_related_26"><item>Asco</item><item>Aversión</item><item>Repugnancia</item></string-array>
     <string-array name="vocab_related_27"><item>Irritación</item><item>Inquietud</item></string-array>
     <string-array name="vocab_related_28"><item>Resentimiento</item><item>Cinismo</item><item>Herida</item></string-array>
-    <string name="journal_cancel">Cancelar</string>
-    <string name="journal_ai_reflection_title">Una reflexión para ti</string>
-    <string name="today_intentions_title">Intenciones diarias</string>
-    <string name="intention_altruism">Altruismo activo</string>
-    <string name="intention_appreciation">Aprecio directo</string>
-    <string name="intention_reflection">Calma analógica</string>
-    <string name="view_all_habits">Ver los 12 micro-hábitos</string>
-    <string name="insights_first_checkin">Haz tu primer registro</string>
-    <string name="insights_balance">Positivo</string>
-    <string name="insights_total_records">Registros</string>
-    <string name="insights_other_patterns">Otras observaciones</string>
-    <string name="insights_support_title">Apoya a Emova</string>
-    <string name="insights_support_subtitle">Ayúdame a mantener este proyecto sin anuncios y en crecimiento.</string>
-    <string name="insights_support_button">Invítame un café ☕</string>
 
     <!-- Streak pill -->
     <string name="today_streak_days">%d días</string>
@@ -1094,6 +984,16 @@
     <string name="calm_ground_title">Anclaje 5-4-3-2-1</string>
     <string name="calm_ground_desc">Cuando todo te abruma, tus sentidos te devuelven al presente.</string>
     <string name="calm_ground_time">2 min</string>
+    <string name="calm_sec_sleep">Para dormir</string>
+    <string name="calm_sleep_hint">Baja el brillo y silencia las notificaciones antes de empezar.</string>
+    <string name="mf_sl10_title">Soltar el día</string>
+    <string name="mf_sl10_desc">Una relajación corta para quedarte dormido.</string>
+    <string name="mf_sl20_title">Descenso al sueño</string>
+    <string name="mf_sl20_desc">Respiración, una escalera y un lugar tranquilo.</string>
+    <string name="mf_sl20b_title">Cuenta regresiva</string>
+    <string name="mf_sl20b_desc">Sin imágenes: solo respiración y números.</string>
+    <string name="mf_sl20c_title">Paseo nocturno</string>
+    <string name="mf_sl20c_desc">Un paseo bajo las estrellas hasta una cabaña con lluvia.</string>
     <string name="ins_tab_summary">Resumen</string>
     <string name="ins_tab_history">Registros</string>
     <string name="ins_h_empty">Aún no hay registros en este período.</string>
@@ -1218,7 +1118,6 @@
     <!-- vibration guide -->
     <string name="breathe_get_ready">Prepárate…</string>
     <string name="haptic_title">Puedes cerrar los ojos</string>
-    <string name="haptic_toggle">Guía con vibración</string>
     <string name="haptic_how">¿Cómo funciona?</string>
     <string name="haptic_hide">Ocultar</string>
     <string name="haptic_intro">Tu teléfono vibrará cada vez que cambie la fase de la respiración, para que no necesites mirar la pantalla. Toca cada una para sentirla antes de empezar.</string>

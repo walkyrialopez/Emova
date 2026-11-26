@@ -1,4 +1,5 @@
 package com.emotionalintelligence.emova.ui.calm
+// Destino: app/src/main/java/com/emotionalintelligence/emova/ui/calm/CalmScreen.kt
 
 import android.content.Context
 import androidx.compose.animation.AnimatedVisibility
@@ -47,6 +48,8 @@ import com.emotionalintelligence.emova.ui.components.WhyInfoButton
 import com.emotionalintelligence.emova.ui.mindfulness.MindfulSession
 import com.emotionalintelligence.emova.ui.mindfulness.MindfulSessionPlayer
 import com.emotionalintelligence.emova.ui.mindfulness.MindfulSessionRows
+import com.emotionalintelligence.emova.ui.mindfulness.anySleepAudio
+import com.emotionalintelligence.emova.ui.mindfulness.sleepSessions
 import com.emotionalintelligence.emova.ui.sos.GroundingExercise
 import java.text.SimpleDateFormat
 import java.util.Date
@@ -56,7 +59,7 @@ private val Ink = Color(0xFF1A1A2E)
 private val Muted = Color(0xFF6B6B8A)
 private val Accent = Color(0xFF6C63FF)
 
-/** The home screen's "Calma" habit is done once any of the three exercises is completed. */
+/** The home screen's "Calma" habit is done once any of the exercises is completed. */
 private fun markCalmDone(context: Context) {
     val today = SimpleDateFormat("yyyy-MM-dd", Locale.getDefault()).format(Date())
     context.getSharedPreferences("emova_today", Context.MODE_PRIVATE)
@@ -64,9 +67,9 @@ private fun markCalmDone(context: Context) {
 }
 
 /**
- * One calm place for everything that settles you down:
- * breathing patterns, the 5-4-3-2-1 grounding exercise (the old "SOS") and guided meditations.
- * The "why does it work" explanations live behind the 💡 button so the screen stays light.
+ * One calm place for everything that settles you down: breathing, the 5-4-3-2-1 grounding exercise,
+ * guided meditations and (when the audio files exist) sleep guides.
+ * The "why does it work" explanations live behind the 💡 button.
  *
  * [onImmersiveChange] lets the parent hide its tab bar while an exercise is running.
  */
@@ -117,8 +120,10 @@ private fun CalmHome(
     onGrounding: () -> Unit,
     onSession: (MindfulSession) -> Unit
 ) {
+    val context = LocalContext.current
     var showInfo by remember { mutableStateOf(false) }
     val names = stringArrayResource(R.array.breathing_pattern_names)
+    val hasSleep = remember { anySleepAudio(context) }
 
     LazyColumn(
         modifier = Modifier.fillMaxSize().background(Color(0xFFF7F6FB)),
@@ -202,6 +207,13 @@ private fun CalmHome(
         // Meditations
         item { SectionLabel(stringResource(R.string.calm_sec_meditate)) }
         item { MindfulSessionRows(onSelect = onSession) }
+
+        // Sleep guides: only shown once at least one audio file has been added
+        if (hasSleep) {
+            item { SectionLabel(stringResource(R.string.calm_sec_sleep)) }
+            item { Text(stringResource(R.string.calm_sleep_hint), fontSize = 12.sp, color = Muted) }
+            item { MindfulSessionRows(sessions = sleepSessions, onSelect = onSession) }
+        }
 
         item { Spacer(Modifier.height(16.dp)) }
     }
